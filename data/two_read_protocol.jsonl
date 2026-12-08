@@ -1,0 +1,6 @@
+{"id": "full_read", "expected": "Read A1-A5 in order at one revision. All five printed controls and handwritten codes match. Follow every cursor; >=2 batches because at most four images per batch."}
+{"id": "edit_reread", "expected": "After erasing only A5 ink and writing K3T7WN, a delta from the completed full-read baseline returns exactly A5 with the new code, same document ID and order, advanced revision, changed A5 hash and unchanged A1-A4 hashes."}
+{"id": "no_change", "expected": "Without any intervening edit, a delta from the completed second baseline returns status current, zero page images, same document/revision/order and no removed IDs."}
+{"id": "stale_revision", "expected": "get_pages for A5 at the first revision after the edit returns isError true with code revision_conflict and zero images. This intentional rejection is the expected result."}
+{"id": "switch_document", "expected": "Open the already-imported B without editing. Old A baseline returns resync_required. Fresh full read returns a different document ID, later account revision, B1, AMBER and no A pages."}
+{"id": "switch_back", "expected": "Open A again without editing. Query the previous A baseline; even A-to-B-to-A requires resync_required. Fresh full read returns original A document/page IDs, later revision and A5 code K3T7WN."}

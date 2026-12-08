@@ -1,0 +1,153 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2718 >>
+stream
+0.10 0.13 0.16 rg
+BT /F2 10 Tf 42 749 Td (CALCULUS / FIND THE FIRST ERROR) Tj ET
+BT /F2 22 Tf 42 720 Td (Error-checking worksheet) Tj ET
+BT /F2 10 Tf 466 749 Td (WORKSHEET  1 / 2) Tj ET
+BT /F1 8.5 Tf 42 54 Td (Original R008 v1.0 | \(c\) 2026 InkDraft. Copy, adapt and share with this notice.) Tj ET
+BT /F1 8.5 Tf 42 42 Td (Full reuse terms: inkdraft.org/resources/r008-v1/LICENSE.txt) Tj ET
+BT /F1 9 Tf 42 30 Td (Paper alone is enough. No app, account or purchase required.) Tj ET
+BT /F1 11 Tf 42 696 Td (Find the first wrong line, or write "no error". Explain and repair the derivative.) Tj ET
+BT /F1 10.5 Tf 42 680 Td (All angles are in radians. x^2 means x squared; * means multiplication.) Tj ET
+BT /F2 12 Tf 42 652 Td (1. A power of a polynomial) Tj ET
+BT /F3 11.3 Tf 42 633 Td (f\(x\) = \(2x^3 - 5\)^4) Tj ET
+BT /F1 9 Tf 370 652 Td (Domain: all real x) Tj ET
+BT /F3 10.4 Tf 52 616 Td (1. u = 2x^3 - 5;  f\(x\) = u^4) Tj ET
+BT /F3 10.4 Tf 52 600 Td (2. f'\(x\) = 4u^3) Tj ET
+BT /F3 10.4 Tf 52 584 Td (3. f'\(x\) = 4\(2x^3 - 5\)^3) Tj ET
+BT /F1 10 Tf 42 562 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 539 m 570 539 l S
+0.65 G 0.45 w 42 520 m 570 520 l S
+BT /F2 12 Tf 42 507 Td (2. A trigonometric composition) Tj ET
+BT /F3 11.3 Tf 42 488 Td (f\(x\) = sin\(3x^2 + 1\)) Tj ET
+BT /F1 9 Tf 370 507 Td (Domain: all real x) Tj ET
+BT /F3 10.4 Tf 52 471 Td (1. u = 3x^2 + 1;  du/dx = 6x) Tj ET
+BT /F3 10.4 Tf 52 455 Td (2. f'\(x\) = cos\(u\) * 6x) Tj ET
+BT /F3 10.4 Tf 52 439 Td (3. f'\(x\) = 6x cos\(3x^2 + 1\)) Tj ET
+BT /F1 10 Tf 42 417 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 394 m 570 394 l S
+0.65 G 0.45 w 42 375 m 570 375 l S
+BT /F2 12 Tf 42 362 Td (3. A product) Tj ET
+BT /F3 11.3 Tf 42 343 Td (f\(x\) = x^2 cos\(x\)) Tj ET
+BT /F1 9 Tf 370 362 Td (Domain: all real x) Tj ET
+BT /F3 10.4 Tf 52 326 Td (1. u = x^2;  v = cos\(x\)) Tj ET
+BT /F3 10.4 Tf 52 310 Td (2. f'\(x\) = u'v') Tj ET
+BT /F3 10.4 Tf 52 294 Td (3. f'\(x\) = -2x sin\(x\)) Tj ET
+BT /F1 10 Tf 42 272 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 249 m 570 249 l S
+0.65 G 0.45 w 42 230 m 570 230 l S
+BT /F2 12 Tf 42 217 Td (4. An exponential factor) Tj ET
+BT /F3 11.3 Tf 42 198 Td (f\(x\) = x e^\(2x\)) Tj ET
+BT /F1 9 Tf 370 217 Td (Domain: all real x) Tj ET
+BT /F3 10.4 Tf 52 181 Td (1. u = x;  v = e^\(2x\)) Tj ET
+BT /F3 10.4 Tf 52 165 Td (2. u' = 1;  v' = e^\(2x\)) Tj ET
+BT /F3 10.4 Tf 52 149 Td (3. f'\(x\) = e^\(2x\) + x e^\(2x\)) Tj ET
+BT /F1 10 Tf 42 127 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 104 m 570 104 l S
+0.65 G 0.45 w 42 85 m 570 85 l S
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 3479 >>
+stream
+0.10 0.13 0.16 rg
+BT /F2 10 Tf 42 749 Td (CALCULUS / FIND THE FIRST ERROR) Tj ET
+BT /F2 22 Tf 42 720 Td (Error-checking worksheet) Tj ET
+BT /F2 10 Tf 466 749 Td (WORKSHEET  2 / 2) Tj ET
+BT /F1 8.5 Tf 42 54 Td (Original R008 v1.0 | \(c\) 2026 InkDraft. Copy, adapt and share with this notice.) Tj ET
+BT /F1 8.5 Tf 42 42 Td (Full reuse terms: inkdraft.org/resources/r008-v1/LICENSE.txt) Tj ET
+BT /F1 9 Tf 42 30 Td (Paper alone is enough. No app, account or purchase required.) Tj ET
+BT /F1 11 Tf 42 696 Td (Keep the stated domain. Do not assume every example contains an error.) Tj ET
+BT /F1 10.5 Tf 42 680 Td (For the final note, ask for clarification before selecting a derivative.) Tj ET
+BT /F2 12 Tf 42 652 Td (5. A quotient) Tj ET
+BT /F3 11.3 Tf 42 633 Td (f\(x\) = \(x^2 + 1\) / \(x - 2\)) Tj ET
+BT /F1 9 Tf 370 652 Td (Domain: x != 2) Tj ET
+BT /F3 10.4 Tf 52 616 Td (1. u = x^2 + 1;  v = x - 2) Tj ET
+BT /F3 10.4 Tf 52 600 Td (2. f'\(x\) = \(u'v - uv'\) / v) Tj ET
+BT /F3 10.4 Tf 52 584 Td (3. f'\(x\) = [2x\(x - 2\) - \(x^2 + 1\)] / \(x - 2\)) Tj ET
+BT /F1 10 Tf 42 562 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 539 m 570 539 l S
+0.65 G 0.45 w 42 520 m 570 520 l S
+BT /F2 12 Tf 42 507 Td (6. Check before correcting) Tj ET
+BT /F3 11.3 Tf 42 488 Td (f\(x\) = \(3x + 2\) / \(x^2 + 1\)) Tj ET
+BT /F1 9 Tf 370 507 Td (Domain: all real x) Tj ET
+BT /F3 10.4 Tf 52 471 Td (1. u = 3x + 2; v = x^2 + 1; u' = 3; v' = 2x) Tj ET
+BT /F3 10.4 Tf 52 455 Td (2. f'\(x\) = [3\(x^2 + 1\) - \(3x + 2\)2x] / \(x^2 + 1\)^2) Tj ET
+BT /F3 10.4 Tf 52 439 Td (3. f'\(x\) = \(-3x^2 - 4x + 3\) / \(x^2 + 1\)^2) Tj ET
+BT /F1 10 Tf 42 417 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 394 m 570 394 l S
+0.65 G 0.45 w 42 375 m 570 375 l S
+BT /F2 12 Tf 42 362 Td (7. The rule or the algebra?) Tj ET
+BT /F3 11.3 Tf 42 343 Td (f\(x\) = \(x^2 - 4\) / \(x + 1\)) Tj ET
+BT /F1 9 Tf 370 362 Td (Domain: x != -1) Tj ET
+BT /F3 10.4 Tf 52 326 Td (1. u = x^2 - 4; v = x + 1; u' = 2x; v' = 1) Tj ET
+BT /F3 10.4 Tf 52 310 Td (2. f'\(x\) = [2x\(x + 1\) - \(x^2 - 4\)] / \(x + 1\)^2) Tj ET
+BT /F3 10.4 Tf 52 294 Td (3. f'\(x\) = \(x^2 + 2x - 4\) / \(x + 1\)^2) Tj ET
+BT /F1 10 Tf 42 272 Td (First error \(or none\): ______  Reason / corrected derivative:) Tj ET
+0.65 G 0.45 w 42 249 m 570 249 l S
+0.65 G 0.45 w 42 230 m 570 230 l S
+BT /F2 12 Tf 42 217 Td (8. When the source is unclear) Tj ET
+BT /F1 10.5 Tf 42 198 Td (The copied exponent placement is unclear.) Tj ET
+0.10 0.13 0.16 RG 1.5 w 1 J 1 j
+65.25 166 m 60.0 164.7 l 57.75 137.4 l S
+54 155.6 m 64.5 156.9 l S
+82.75 166 m 76.0 159.5 l 73 150.4 l 76.0 141.3 l 82.75 136.1 l S
+92 160.8 m 104.0 140 l S
+104.75 162.1 m 92 140 l S
+111 166 m 117.75 159.5 l 120.75 150.4 l 117.75 141.3 l 111 136.1 l S
+130 155.6 m 143.5 155.6 l S
+130 147.8 m 143.5 147.8 l S
+161.0 158.2 m 155.0 160.8 l 149 155.6 l 158.75 147.8 l 161.0 143.9 l 155.0 140 l 149 142.6 l S
+174.0 156.12 m 173.25 140 l S
+174.0 163.4 m 174.45 162.36 l S
+187 140 m 187 159.5 l 188.5 155.6 l 194.5 160.02 l 198.25 155.6 l 199.0 140 l S
+228 160.8 m 240.8 140 l S
+241.6 162.1 m 228 140 l S
+208 181.0 m 210.0 184 l 214.5 184 l 216.5 180.25 l 212.5 174.25 l 208 169 l 217.0 169 l S
+BT /F1 10 Tf 282 174 Td (Ask the writer to clarify. Give both possible readings) Tj ET
+BT /F1 10 Tf 282 159 Td (and conditional derivatives; do not choose one.) Tj ET
+0.65 G 0.45 w 42 116 m 570 116 l S
+0.65 G 0.45 w 42 93 m 570 93 l S
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000340 00000 n 
+0000000486 00000 n 
+0000003255 00000 n 
+0000003401 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6931
+%%EOF

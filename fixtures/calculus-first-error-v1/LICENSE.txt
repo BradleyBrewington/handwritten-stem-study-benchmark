@@ -1,0 +1,28 @@
+R008 ORIGINAL TEACHING MATERIAL REUSE LICENSE
+
+Copyright (c) 2026 InkDraft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of these original R008 teaching materials, to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies, and to permit persons
+to whom the materials are furnished to do so, subject to this condition:
+
+This copyright notice and permission notice shall be included in all copies
+or substantial portions of these original materials. For distributing the
+printable worksheet or key by itself, retaining its printed short-form
+copyright, copy/adapt/share notice and full-terms URL satisfies this condition.
+
+THE MATERIALS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE MATERIALS OR THEIR USE OR OTHER DEALINGS.
+
+Scope: original files in website/public/resources/r008-v1, their original
+generator in experiments/r008/generate.py, and the generated R008 HTML/CSS
+pages calculus-first-error.html, calculus-first-error-key.html and
+calculus-first-error.css. No third-party paper or student writing is included.
+This permission does not relicense the application, other repository content,
+trademarks or third-party works. Reuse does not imply endorsement. Identify
+adaptations so they cannot be mistaken for the checked original version.

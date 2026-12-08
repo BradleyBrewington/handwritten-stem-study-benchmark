@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use these fixtures or evaluation protocols, please cite this dataset."
+title: "Handwritten STEM Study-Loop Benchmark (v1.0)"
+version: "1.0.0"
+date-released: 2026-12-07
+authors:
+  - name: "The InkDraft Team"
+repository-code: "https://github.com/BradleyBrewington/handwritten-stem-study-benchmark"
+url: "https://inkdraft.org/reproducibility-pack"
+license: MIT
+keywords:
+  - stem-education
+  - handwriting
+  - ipad
+  - ai-tutoring
+  - socratic-tutor
+  - mcp
+  - calculus

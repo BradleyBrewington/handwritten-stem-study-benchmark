@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "packId": "inkdraft-r006-v1",
+  "evidenceType": "reviewer_report",
+  "run": {
+    "dateUTC": null,
+    "client": null,
+    "model": null,
+    "appBuild": null,
+    "iPadOS": null,
+    "syntheticAccountConfirmed": false,
+    "toolEvidenceInspected": false
+  },
+  "cases": {
+    "full_read": {
+      "status": "not_run",
+      "reason": null,
+      "observed": null
+    },
+    "edit_reread": {
+      "status": "not_run",
+      "reason": null,
+      "observed": null
+    },
+    "no_change": {
+      "status": "not_run",
+      "reason": null,
+      "observed": null
+    },
+    "stale_revision": {
+      "status": "not_run",
+      "reason": null,
+      "observed": null
+    },
+    "switch_document": {
+      "status": "not_run",
+      "reason": null,
+      "observed": null
+    },
+    "switch_back": {
+      "status": "not_run",
+      "reason": null,
+      "observed": null
+    }
+  }
+}

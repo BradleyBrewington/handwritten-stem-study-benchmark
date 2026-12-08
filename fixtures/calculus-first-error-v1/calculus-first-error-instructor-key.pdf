@@ -1,0 +1,118 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 2564 >>
+stream
+0.10 0.13 0.16 rg
+BT /F2 10 Tf 42 749 Td (CALCULUS / FIND THE FIRST ERROR) Tj ET
+BT /F2 22 Tf 42 720 Td (Instructor key) Tj ET
+BT /F2 10 Tf 466 749 Td (KEY  1 / 2) Tj ET
+BT /F1 8.5 Tf 42 54 Td (Original R008 v1.0 | \(c\) 2026 InkDraft. Copy, adapt and share with this notice.) Tj ET
+BT /F1 8.5 Tf 42 42 Td (Full reuse terms: inkdraft.org/resources/r008-v1/LICENSE.txt) Tj ET
+BT /F1 9 Tf 42 30 Td (Paper alone is enough. No app, account or purchase required.) Tj ET
+BT /F1 10.5 Tf 42 693 Td (Use after learners have made their own decisions. Equivalent correct forms are valid.) Tj ET
+BT /F2 12 Tf 42 660 Td (1. First error: line 2) Tj ET
+BT /F1 10.5 Tf 42 641 Td (Line 2 differentiates with respect to x but omits du/dx. Since du/dx = 6x^2, the outer) Tj ET
+BT /F1 10.5 Tf 42 627 Td (derivative must be multiplied by 6x^2.) Tj ET
+BT /F3 10.8 Tf 42 608 Td (f'\(x\) = 24x^2\(2x^3 - 5\)^3) Tj ET
+BT /F1 9.5 Tf 42 586 Td (At x = 1 the derivative is -648; the proposed result is -108.) Tj ET
+BT /F1 9.5 Tf 42 571 Td (Domain: all real x) Tj ET
+BT /F2 12 Tf 42 512 Td (2. No error) Tj ET
+BT /F1 10.5 Tf 42 493 Td (No error. The cosine is evaluated at the whole inner expression, and the inner derivative 6x) Tj ET
+BT /F1 10.5 Tf 42 479 Td (is included. Do not change correct work just because other examples contain mistakes.) Tj ET
+BT /F3 10.8 Tf 42 460 Td (f'\(x\) = 6x cos\(3x^2 + 1\)) Tj ET
+BT /F1 9.5 Tf 42 438 Td (The derivative is 0 at x = 0. That single value alone does not prove the formula.) Tj ET
+BT /F1 9.5 Tf 42 423 Td (Domain: all real x) Tj ET
+BT /F2 12 Tf 42 364 Td (3. First error: line 2) Tj ET
+BT /F1 10.5 Tf 42 345 Td (Line 2 uses a product of derivatives. The derivative of uv is u'v + uv'. Keep the) Tj ET
+BT /F1 10.5 Tf 42 331 Td (undifferentiated factor in each term.) Tj ET
+BT /F3 10.8 Tf 42 312 Td (f'\(x\) = 2x cos\(x\) - x^2 sin\(x\)) Tj ET
+BT /F1 9.5 Tf 42 290 Td (At x = pi, the derivative is -2pi; the proposed result is 0.) Tj ET
+BT /F1 9.5 Tf 42 275 Td (Domain: all real x) Tj ET
+BT /F2 12 Tf 42 216 Td (4. First error: line 2) Tj ET
+BT /F1 10.5 Tf 42 197 Td (The product-rule structure in line 3 is consistent with line 2, but line 2 first goes wrong:) Tj ET
+BT /F1 10.5 Tf 42 183 Td (v' needs the inner derivative 2. Locate that earlier mistake rather than blaming the product) Tj ET
+BT /F1 10.5 Tf 42 169 Td (rule.) Tj ET
+BT /F3 10.8 Tf 42 150 Td (f'\(x\) = e^\(2x\) + 2x e^\(2x\)) Tj ET
+BT /F1 9.5 Tf 42 128 Td (At x = 1, the derivative is 3e^2; the proposed result is 2e^2.) Tj ET
+BT /F1 9.5 Tf 42 113 Td (Domain: all real x) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 2811 >>
+stream
+0.10 0.13 0.16 rg
+BT /F2 10 Tf 42 749 Td (CALCULUS / FIND THE FIRST ERROR) Tj ET
+BT /F2 22 Tf 42 720 Td (Instructor key) Tj ET
+BT /F2 10 Tf 466 749 Td (KEY  2 / 2) Tj ET
+BT /F1 8.5 Tf 42 54 Td (Original R008 v1.0 | \(c\) 2026 InkDraft. Copy, adapt and share with this notice.) Tj ET
+BT /F1 8.5 Tf 42 42 Td (Full reuse terms: inkdraft.org/resources/r008-v1/LICENSE.txt) Tj ET
+BT /F1 9 Tf 42 30 Td (Paper alone is enough. No app, account or purchase required.) Tj ET
+BT /F1 10.5 Tf 42 693 Td (Use after learners have made their own decisions. Equivalent correct forms are valid.) Tj ET
+BT /F2 12 Tf 42 660 Td (5. First error: line 2) Tj ET
+BT /F1 10.5 Tf 42 641 Td (Line 2 is missing the square on the denominator. The rule is \(u'v - uv'\) / v^2, where v is) Tj ET
+BT /F1 10.5 Tf 42 627 Td (nonzero. The numerator's order is already correct.) Tj ET
+BT /F3 10.8 Tf 42 608 Td (f'\(x\) = \(x^2 - 4x - 1\) / \(x - 2\)^2) Tj ET
+BT /F1 9.5 Tf 42 586 Td (At x = 0, the derivative is -1/4; the proposed result is 1/2.) Tj ET
+BT /F1 9.5 Tf 42 571 Td (Domain: x != 2) Tj ET
+BT /F2 12 Tf 42 512 Td (6. No error) Tj ET
+BT /F1 10.5 Tf 42 493 Td (No error, with u = 3x + 2 and v = x^2 + 1. Expanding the numerator gives 3x^2 + 3 - 6x^2 - 4x.) Tj ET
+BT /F1 10.5 Tf 42 479 Td (The denominator is positive for every real x.) Tj ET
+BT /F3 10.8 Tf 42 460 Td (f'\(x\) = \(-3x^2 - 4x + 3\) / \(x^2 + 1\)^2) Tj ET
+BT /F1 9.5 Tf 42 438 Td (At x = 0, the derivative is 3.) Tj ET
+BT /F1 9.5 Tf 42 423 Td (Domain: all real x) Tj ET
+BT /F2 12 Tf 42 364 Td (7. First error: line 3) Tj ET
+BT /F1 10.5 Tf 42 345 Td (With u = x^2 - 4 and v = x + 1, lines 1 and 2 are correct. In line 3, subtracting \(x^2 - 4\)) Tj ET
+BT /F1 10.5 Tf 42 331 Td (gives -x^2 + 4. The constant must be +4, not -4.) Tj ET
+BT /F3 10.8 Tf 42 312 Td (f'\(x\) = \(x^2 + 2x + 4\) / \(x + 1\)^2) Tj ET
+BT /F1 9.5 Tf 42 290 Td (At x = 0, the derivative is 4; the proposed result is -4.) Tj ET
+BT /F1 9.5 Tf 42 275 Td (Domain: x != -1) Tj ET
+BT /F2 12 Tf 42 216 Td (8. Clarification required) Tj ET
+BT /F1 10.5 Tf 42 197 Td (The raised 2 is between sin and x in this deliberately ambiguous copied note. Ask whether the) Tj ET
+BT /F1 10.5 Tf 42 183 Td (writer means sin\(x^2\) or \(sin\(x\)\)^2; ask them to rewrite it with parentheses. Do not select) Tj ET
+BT /F1 10.5 Tf 42 169 Td (either reading from context or declare a unique derivative.) Tj ET
+BT /F3 11 Tf 42 151 Td (If sin\(x^2\): f'\(x\) = 2x cos\(x^2\).) Tj ET
+BT /F3 11 Tf 42 134 Td (If \(sin\(x\)\)^2: f'\(x\) = 2 sin\(x\) cos\(x\).) Tj ET
+BT /F1 9.5 Tf 42 113 Td (Both conditional derivatives are valid. At x = 1 they are 2 cos\(1\) and 2 sin\(1\) cos\(1\),) Tj ET
+BT /F1 9.5 Tf 42 101 Td (respectively, and are different.) Tj ET
+BT /F1 9.5 Tf 42 86 Td (Domain: all real x under either proposed reading) Tj ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000340 00000 n 
+0000000486 00000 n 
+0000003101 00000 n 
+0000003247 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+6109
+%%EOF
