@@ -22,6 +22,9 @@ size_categories:
 
 # Handwritten STEM Study-Loop Benchmark (v1.0)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24964593.svg)](https://doi.org/10.5281/zenodo.24964593)
+[![Hugging Face Dataset](https://img.shields.io/badge/HuggingFace-Dataset-yellow)](https://huggingface.co/datasets/Bradley-Brewington/handwritten-stem-study-loop-benchmark)
+
 **Open, deterministic synthetic fixtures and evaluation protocols for testing how AI assistants (ChatGPT, Claude, Gemini, and MCP-connected agents) handle iterative handwritten STEM study workflows on iPad.**
 
 > **Honesty & Provenance Notice:** All worksheets, calculus derivations, stroke PNGs, and reference PDFs in this repository are **100% original, synthetic, deterministically generated inputs** (Python standard library). No student papers, private coursework, or fabricated model scores are included. Because the ground truth is public, this is a **workflow reproducibility and verification pack**, not a blinded OCR leaderboard.
@@ -86,7 +89,8 @@ If you use these fixtures or protocols in an education study, blog post, or eval
   author       = {{The InkDraft Team}},
   title        = {Handwritten STEM Study-Loop Benchmark (v1.0)},
   year         = {2026},
-  publisher    = {GitHub / Hugging Face},
-  url          = {https://github.com/BradleyBrewington/handwritten-stem-study-benchmark}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24964593},
+  url          = {https://doi.org/10.5281/zenodo.24964593}
 }
 ```
