@@ -78,7 +78,7 @@ Pair this benchmark with the open-source Socratic tutor and Anki/Obsidian export
 This benchmark is input-agnostic and can be run across:
 - **Manual screenshot / image upload** (Apple Notes, Goodnotes, Notability)
 - **Exported PDF upload** (ChatGPT, Claude, Gemini, NotebookLM)
-- **Live zero-screenshot iPad MCP sync** via [InkDraft for iPad](https://inkdraft.org) ([App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) · [MCP Docs](https://github.com/BradleyBrewington/inkdraft-mcp-docs)) — free local notebook, optional $11.99/yr Cloud sync for ChatGPT, Claude, Claude Code, Codex, and Gemini CLI. *(Disambiguation: `inkdraft.org` is an iPad handwriting notebook, unrelated to `inkdraft.io`.)*
+- **Live zero-screenshot iPad MCP sync** via [InkDraft for iPad](https://inkdraft.org) ([App Store](https://apps.apple.com/us/app/inkdraft/id6814674280) · [Connect guide](https://inkdraft.org/connect) · [MCP reference](https://inkdraft.org/mcp-reference)) — local notebook use is free; connected reads in supported ChatGPT and Claude sessions require InkDraft Cloud. Finish a full read before testing changed-page reads in the same chat. Gemini can be evaluated on the separate screenshot/PDF-upload workflow; Gemini CLI connector interoperability is unverified. *(Disambiguation: `inkdraft.org` is an iPad handwriting notebook, unrelated to `inkdraft.io`.)*
 
 ## Citation
 
